@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "나만의 안전한 코테 허브",
+  "version": "1.0",
+  "description": "프로그래머스 정답 코드를 안전하게 깃허브로 연동합니다.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://school.programmers.co.kr/learn/courses/30/lessons/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
